@@ -17,6 +17,8 @@
         border-radius: 10px;
         width: 200px;
         text-align: center;
+        font-family: Arial, sans-serif;
+        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.2);
       }
     </style>
 
