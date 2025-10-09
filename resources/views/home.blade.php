@@ -11,7 +11,7 @@
   <div class="card">
     <style>
       .card {
-
+        background-color: black;
       }
     </style>
 
