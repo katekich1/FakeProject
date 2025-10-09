@@ -1,28 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+    <meta charset="UTF-8">
+    <title>Home - FakeProject</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <h1> Belajar </h1>
-  <p> belajar yu </p>
-  <div class="card">
-    <style>
-      .card {
-        background-color: black;
-        color: white;
-        padding: 10px;
-        border-radius: 10px;
-        width: 200px;
-        text-align: center;
-        font-family: Arial, sans-serif;
-        box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.2);
-      }
-    </style>
-
-    <h2> Hallo nama saya aditya </h2>
-  </div>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="bg-white p-8 rounded-xl shadow-md text-center">
+        <h1 class="text-2xl font-bold mb-4">Selamat datang, {{ Auth::user()->name ?? 'User' }} 👋</h1>
+        <a href="{{ route('logout') }}" class="text-red-600 hover:underline">Logout</a>
+    </div>
 </body>
 </html>
