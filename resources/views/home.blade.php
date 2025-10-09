@@ -8,5 +8,14 @@
 <body>
   <h1> Belajar </h1>
   <p> belajar yu </p>
+  <div class="card">
+    <style>
+      .card {
+
+      }
+    </style>
+
+    <h2> Hallo nama saya aditya </h2>
+  </div>
 </body>
 </html>
