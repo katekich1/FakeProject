@@ -12,6 +12,11 @@
     <style>
       .card {
         background-color: black;
+        color: white;
+        padding: 10px;
+        border-radius: 10px;
+        width: 200px;
+        text-align: center;
       }
     </style>
 
